@@ -1,3 +1,9 @@
+## [4.3.31](https://github.com/marcoturi/fastify-boilerplate/compare/v4.3.30...v4.3.31) (2026-12-02)
+
+### Bug Fixes
+
+* **deps:** update dependency postgres to v3.4.10 ([#1280](https://github.com/marcoturi/fastify-boilerplate/issues/1280)) ([7aeccb3](https://github.com/marcoturi/fastify-boilerplate/commit/7aeccb3dbb2ea163abd8565a0e6823dbfa16b65e))
+
 ## [4.3.30](https://github.com/marcoturi/fastify-boilerplate/compare/v4.3.29...v4.3.30) (2026-11-28)
 
 ### Bug Fixes
