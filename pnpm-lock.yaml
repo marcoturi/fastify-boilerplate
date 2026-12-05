@@ -201,8 +201,8 @@ importers:
         specifier: 0.21.4
         version: 0.21.4(@opentelemetry/api@1.10.0)(supports-color@10.2.2)
       '@fastify/request-context':
-        specifier: 7.0.5
-        version: 7.0.5
+        specifier: 7.0.6
+        version: 7.0.6
       '@fastify/swagger':
         specifier: 9.9.5
         version: 9.9.5(supports-color@10.2.2)
@@ -720,8 +720,8 @@ packages:
   '@fastify/proxy-addr@5.1.0':
     resolution: {integrity: sha512-INS+6gh91cLUjB+PVHfu1UqcB76Sqtpyp7bnL+FYojhjygvOPA9ctiD/JDKsyD9Xgu4hUhCSJBPig/w7duNajw==}
 
-  '@fastify/request-context@7.0.5':
-    resolution: {integrity: sha512-1AZaTUZVgPJf5xl2GXq+JRWNdhXPucNsxXsP06p/S3Te1XZJe0GD28p/VHAVbZ3wLMhyrZqjKZ01g1v13VFpBg==}
+  '@fastify/request-context@7.0.6':
+    resolution: {integrity: sha512-yu0xEhqd3A3wSCT5Pe+C+M+mztOSEEI6EYOKOVcg142D6+ccGQVF6FdKKHZr5oU6iwNzQWotTHP07wb4KX/KsQ==}
 
   '@fastify/send@4.1.0':
     resolution: {integrity: sha512-TMYeQLCBSy2TOFmV95hQWkiTYgC/SEx7vMdV+wnZVX4tt8VBLKzmH8vV9OzJehV0+XBfg+WxPMt5wp+JBUKsVw==}
@@ -4274,7 +4274,7 @@ snapshots:
       '@fastify/forwarded': 3.0.1
       ipaddr.js: 2.4.0
 
-  '@fastify/request-context@7.0.5':
+  '@fastify/request-context@7.0.6':
     dependencies:
       fastify-plugin: 6.0.1
 
