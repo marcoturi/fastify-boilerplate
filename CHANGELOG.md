@@ -1,3 +1,9 @@
+## [4.3.32](https://github.com/marcoturi/fastify-boilerplate/compare/v4.3.31...v4.3.32) (2026-12-05)
+
+### Bug Fixes
+
+* **deps:** update dependency @fastify/request-context to v7.0.6 ([#1284](https://github.com/marcoturi/fastify-boilerplate/issues/1284)) ([c276581](https://github.com/marcoturi/fastify-boilerplate/commit/c276581727b9602be60e2d794e00b3a5b0b2c985))
+
 ## [4.3.31](https://github.com/marcoturi/fastify-boilerplate/compare/v4.3.30...v4.3.31) (2026-12-02)
 
 ### Bug Fixes
