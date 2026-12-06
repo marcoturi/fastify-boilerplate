@@ -1,3 +1,9 @@
+## [4.3.33](https://github.com/marcoturi/fastify-boilerplate/compare/v4.3.32...v4.3.33) (2026-12-06)
+
+### Bug Fixes
+
+* **deps:** update dependency @fastify/helmet to v13.2.1 ([#1285](https://github.com/marcoturi/fastify-boilerplate/issues/1285)) ([46acf69](https://github.com/marcoturi/fastify-boilerplate/commit/46acf69cb6b471ecb92c6e1647977ceb154f9463))
+
 ## [4.3.32](https://github.com/marcoturi/fastify-boilerplate/compare/v4.3.31...v4.3.32) (2026-12-05)
 
 ### Bug Fixes
