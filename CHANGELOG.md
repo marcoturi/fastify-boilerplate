@@ -1,3 +1,9 @@
+## [4.3.34](https://github.com/marcoturi/fastify-boilerplate/compare/v4.3.33...v4.3.34) (2026-12-06)
+
+### Bug Fixes
+
+* **deps:** update dependency typebox to v1.4.8 ([#1286](https://github.com/marcoturi/fastify-boilerplate/issues/1286)) ([4787992](https://github.com/marcoturi/fastify-boilerplate/commit/47879929e1cd39750c665cac59e1dd207533d8db))
+
 ## [4.3.33](https://github.com/marcoturi/fastify-boilerplate/compare/v4.3.32...v4.3.33) (2026-12-06)
 
 ### Bug Fixes
