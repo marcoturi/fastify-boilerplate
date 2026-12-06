@@ -12,7 +12,7 @@ FROM base AS deps
 # Node >= 25 no longer bundles Corepack: install it to get the pnpm pinned in packageManager.
 # Only this stage needs it: the production image runs node alone
 # renovate: datasource=npm depName=corepack
-ARG COREPACK_VERSION=0.36.0
+ARG COREPACK_VERSION=0.37.0
 RUN npm install -g corepack@${COREPACK_VERSION} && corepack enable
 
 # pnpm-workspace.yaml holds pnpm settings that a frozen install checks (e.g. minimumReleaseAge)
