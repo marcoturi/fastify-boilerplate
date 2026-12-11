@@ -190,7 +190,7 @@ importers:
         version: 6.6.0
       '@fastify/awilix':
         specifier: 8.3.2
-        version: 8.3.2(awilix@13.0.7)(fastify@5.12.8)
+        version: 8.3.2(awilix@14.0.2)(fastify@5.12.8)
       '@fastify/cors':
         specifier: 11.4.3
         version: 11.4.3
@@ -234,8 +234,8 @@ importers:
         specifier: 3.0.1
         version: 3.0.1(ajv@8.20.0)
       awilix:
-        specifier: 13.0.7
-        version: 13.0.7
+        specifier: 14.0.2
+        version: 14.0.2
       env-schema:
         specifier: 8.0.2
         version: 8.0.2
@@ -1702,8 +1702,8 @@ packages:
     peerDependencies:
       awilix: '>=9.0.0'
 
-  awilix@13.0.7:
-    resolution: {integrity: sha512-M7B1oVIyWrkY7RmQgczsdqpCI+j0+t0UjL5h1G/qqr4fRFo+zxI5E/0QUuOc5zdPg740BpUv4V+QSXNNBQlonQ==}
+  awilix@14.0.2:
+    resolution: {integrity: sha512-fJua7wjA37qlaIJq4FlbwBC1jqTUxhS4EDnIzk14g0dVCXOW41TN0k3b2tlU/VftVsP+QZNKhIRdKaRYqb0/5g==}
     engines: {node: '>=20.0.0'}
 
   balanced-match@1.0.2:
@@ -2687,6 +2687,7 @@ packages:
   marked-terminal@7.3.0:
     resolution: {integrity: sha512-t4rBvPsHc57uE/2nJOLmMbZCQ4tgAccAED3ngXQqW6g+TxA488JzJ+FK3lQkzBQOI1mRV/r/Kq+1ZlJ4D0owQw==}
     engines: {node: '>=16.0.0'}
+    deprecated: Contains a bug, please upgrade to 7.3.1
     peerDependencies:
       marked: '>=1 <16'
 
@@ -4228,10 +4229,10 @@ snapshots:
 
   '@fastify/autoload@6.6.0': {}
 
-  '@fastify/awilix@8.3.2(awilix@13.0.7)(fastify@5.12.8)':
+  '@fastify/awilix@8.3.2(awilix@14.0.2)(fastify@5.12.8)':
     dependencies:
-      awilix: 13.0.7
-      awilix-manager: 7.1.0(awilix@13.0.7)
+      awilix: 14.0.2
+      awilix-manager: 7.1.0(awilix@14.0.2)
       fastify: 5.12.8
       fastify-plugin: 6.0.1
 
@@ -5535,11 +5536,11 @@ snapshots:
       '@fastify/error': 4.2.0
       fastq: 1.20.1
 
-  awilix-manager@7.1.0(awilix@13.0.7):
+  awilix-manager@7.1.0(awilix@14.0.2):
     dependencies:
-      awilix: 13.0.7
+      awilix: 14.0.2
 
-  awilix@13.0.7:
+  awilix@14.0.2:
     dependencies:
       fast-glob: 3.3.3
 
